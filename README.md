@@ -1,7 +1,7 @@
 ## Hi, I am Nikita ✨
 
 🧬 I work with biological data to find patterns and insights.<br/>
-💻 Skilled in Python, R, and working with DNA/RNA data.<br/>
+💻 Skilled in Python, R <br/>
 📊 Love turning big data into clear, useful results.<br/>
 🚀 Always learning and trying new tools.<br/>
 
